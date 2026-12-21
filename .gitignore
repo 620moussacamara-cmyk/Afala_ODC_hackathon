@@ -9,6 +9,8 @@ vite.config.*.timestamp-*
 *-debug.log*
 logs/
 *.log
+AGENTS.md
+CLAUDE.md
 .claude-replay.*
 .tmp-*
 /
