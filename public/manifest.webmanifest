@@ -1,0 +1,22 @@
+{
+  "name": "AFALA — Joue. Parle. Contribue.",
+  "short_name": "AFALA",
+  "description": "La voix de nos langues, la force de la Guinée.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#123B67",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/afala-app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/afala-app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
